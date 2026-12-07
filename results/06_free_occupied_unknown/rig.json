@@ -1,0 +1,59 @@
+{
+ "sequences": [
+  "CasualSpin",
+  "CasualSquat",
+  "BlueBackpack",
+  "BlueSpin",
+  "BlueSquat",
+  "ReadyForWinter"
+ ],
+ "cell_voxels": 8.0,
+ "frame_step": 25,
+ "cameras": {
+  "2": {
+   "surface_occupied": 0.574217397471269,
+   "surface_unknown": 0.26676638225714366,
+   "surface_free_wrong": 0.1590162235001723,
+   "empty_free": 0.9827095001935959,
+   "empty_unknown": 0.01729050373348097,
+   "empty_occupied_wrong": 0.0,
+   "unknown_cells": 3947.983333333333
+  },
+  "3": {
+   "surface_occupied": 0.7901345133781433,
+   "surface_unknown": 0.11202096547931432,
+   "surface_free_wrong": 0.09784452517827352,
+   "empty_free": 0.9898818711439769,
+   "empty_unknown": 0.010118130873888732,
+   "empty_occupied_wrong": 0.0,
+   "unknown_cells": 2593.7166666666667
+  },
+  "4": {
+   "surface_occupied": 0.8519302695989609,
+   "surface_unknown": 0.07115261973813176,
+   "surface_free_wrong": 0.07691711634397506,
+   "empty_free": 0.9958919167518616,
+   "empty_unknown": 0.004108082059550118,
+   "empty_occupied_wrong": 0.0,
+   "unknown_cells": 1989.1166666666666
+  },
+  "6": {
+   "surface_occupied": 0.9121106714010239,
+   "surface_unknown": 0.04392799874767661,
+   "surface_free_wrong": 0.043961337426056464,
+   "empty_free": 0.9972980956236521,
+   "empty_unknown": 0.0027019063221511413,
+   "empty_occupied_wrong": 0.0,
+   "unknown_cells": 1723.75
+  },
+  "8": {
+   "surface_occupied": 0.9296671221653621,
+   "surface_unknown": 0.03458395171910524,
+   "surface_free_wrong": 0.03574892850592733,
+   "empty_free": 0.9977676828702291,
+   "empty_unknown": 0.0022323230213866434,
+   "empty_occupied_wrong": 0.0,
+   "unknown_cells": 1628.8666666666666
+  }
+ }
+}

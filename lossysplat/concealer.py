@@ -104,7 +104,7 @@ def masked_loss(model, logits, target, mask):
 
 @torch.no_grad()
 def fill(model, digits, mask, prev_digits, prev_mask, steps=8, order="confidence", temperature=0.0,
-         generator=None):
+         generator=None, trace=None):
     """Fill the masked positions of `digits` in `steps` rounds.
 
     In each round the model predicts every still-masked position; a share of them (equal per round) is fixed.
@@ -112,7 +112,8 @@ def fill(model, digits, mask, prev_digits, prev_mask, steps=8, order="confidence
     temperature 1 is ancestral sampling of the masked diffusion. `temperature` 0 takes the most probable digit.
 
     Returns the filled digits and, for every filled position, the log-probability of its chosen token at the
-    round it was fixed (0 elsewhere).
+    round it was fixed (0 elsewhere). If `trace` is a list, the state after every round is appended to it as
+    (digits, still-masked positions, most probable prediction for every position).
     """
     digits, remaining = digits.clone(), mask.clone()
     confidence = torch.zeros(mask.shape, device=digits.device)
@@ -144,4 +145,6 @@ def fill(model, digits, mask, prev_digits, prev_mask, steps=8, order="confidence
         digits[newly] = pred[newly]
         confidence[newly] = score[newly]
         remaining = stay
+        if trace is not None:
+            trace.append((digits.clone(), remaining.clone(), pred.clone()))
     return digits, confidence

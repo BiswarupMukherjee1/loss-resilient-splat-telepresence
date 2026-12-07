@@ -1,0 +1,143 @@
+{
+ "sequences": [
+  "CasualSpin",
+  "CasualSquat",
+  "BlueBackpack",
+  "BlueSpin",
+  "BlueSquat",
+  "ReadyForWinter"
+ ],
+ "cell_voxels": 8.0,
+ "starts": [
+  20,
+  50,
+  80
+ ],
+ "concealer_trained_step": 30000,
+ "pairs": {
+  "adjacent": {
+   "copy": {
+    "frame_1": {
+     "in_free_space": 0.09796871689872609,
+     "on_measured_surface": 0.3616849597957399,
+     "in_unknown_space": 0.5403463492790858,
+     "within_one_cell_of_true_surface": 0.997476276424196
+    },
+    "frame_5": {
+     "in_free_space": 0.2776366223891576,
+     "on_measured_surface": 0.24172080246110758,
+     "in_unknown_space": 0.4806426117817561,
+     "within_one_cell_of_true_surface": 0.9040812419520484
+    },
+    "frame_25": {
+     "in_free_space": 0.5203097686171532,
+     "on_measured_surface": 0.12270225915643904,
+     "in_unknown_space": 0.3569880152742068,
+     "within_one_cell_of_true_surface": 0.6536727978123559
+    }
+   },
+   "concealer": {
+    "frame_1": {
+     "in_free_space": 0.08869552633000745,
+     "on_measured_surface": 0.35197297897603774,
+     "in_unknown_space": 0.5593315147691302,
+     "within_one_cell_of_true_surface": 0.9958319962024689
+    },
+    "frame_5": {
+     "in_free_space": 0.2540327374719911,
+     "on_measured_surface": 0.24582766162024605,
+     "in_unknown_space": 0.5001396139462789,
+     "within_one_cell_of_true_surface": 0.9244633615016937
+    },
+    "frame_25": {
+     "in_free_space": 0.4357639141380787,
+     "on_measured_surface": 0.12632192215985721,
+     "in_unknown_space": 0.4379141819145944,
+     "within_one_cell_of_true_surface": 0.703117259674602
+    }
+   },
+   "concealer_no_prev": {
+    "frame_1": {
+     "in_free_space": 0.4663422364327643,
+     "on_measured_surface": 0.09998310978213946,
+     "in_unknown_space": 0.433674655854702,
+     "within_one_cell_of_true_surface": 0.6771582249138091
+    },
+    "frame_5": {
+     "in_free_space": 0.453649898370107,
+     "on_measured_surface": 0.09669846006565624,
+     "in_unknown_space": 0.44965162293778527,
+     "within_one_cell_of_true_surface": 0.6702723337544335
+    },
+    "frame_25": {
+     "in_free_space": 0.4911869722935889,
+     "on_measured_surface": 0.08593287650081846,
+     "in_unknown_space": 0.4228801644510693,
+     "within_one_cell_of_true_surface": 0.6236139982938766
+    }
+   }
+  },
+  "opposite": {
+   "copy": {
+    "frame_1": {
+     "in_free_space": 0.13219025834567016,
+     "on_measured_surface": 0.6926924801535077,
+     "in_unknown_space": 0.17511727122796905,
+     "within_one_cell_of_true_surface": 0.996036195092731
+    },
+    "frame_5": {
+     "in_free_space": 0.3694317957593335,
+     "on_measured_surface": 0.43691618657774395,
+     "in_unknown_space": 0.19365202511350313,
+     "within_one_cell_of_true_surface": 0.880006773604287
+    },
+    "frame_25": {
+     "in_free_space": 0.5826457722319497,
+     "on_measured_surface": 0.24649710456530252,
+     "in_unknown_space": 0.17085713893175125,
+     "within_one_cell_of_true_surface": 0.6625685294469198
+    }
+   },
+   "concealer": {
+    "frame_1": {
+     "in_free_space": 0.12076100727750196,
+     "on_measured_surface": 0.6813402275244395,
+     "in_unknown_space": 0.1978987796852986,
+     "within_one_cell_of_true_surface": 0.9970544576644897
+    },
+    "frame_5": {
+     "in_free_space": 0.35021836765938336,
+     "on_measured_surface": 0.4325233946243922,
+     "in_unknown_space": 0.2172582782804966,
+     "within_one_cell_of_true_surface": 0.8974273171689775
+    },
+    "frame_25": {
+     "in_free_space": 0.5414995551109314,
+     "on_measured_surface": 0.25799713283777237,
+     "in_unknown_space": 0.20050333357519573,
+     "within_one_cell_of_true_surface": 0.6892057657241821
+    }
+   },
+   "concealer_no_prev": {
+    "frame_1": {
+     "in_free_space": 0.5571786612272263,
+     "on_measured_surface": 0.18053479741017023,
+     "in_unknown_space": 0.26228654260436696,
+     "within_one_cell_of_true_surface": 0.6375547647476196
+    },
+    "frame_5": {
+     "in_free_space": 0.555306182967292,
+     "on_measured_surface": 0.1998327589697308,
+     "in_unknown_space": 0.24486106923884815,
+     "within_one_cell_of_true_surface": 0.6604921403858397
+    },
+    "frame_25": {
+     "in_free_space": 0.585388547844357,
+     "on_measured_surface": 0.19521648436784744,
+     "in_unknown_space": 0.21939497648013961,
+     "within_one_cell_of_true_surface": 0.6048860036664538
+    }
+   }
+  }
+ }
+}

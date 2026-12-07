@@ -1,0 +1,81 @@
+{
+ "frames": 100,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "sampler": {
+  "steps": 16,
+  "order": "random",
+  "temperature": 0.0
+ },
+ "positions": 2386176,
+ "auroc_low_confidence_flags_worse_half": 0.1324780136346817,
+ "spearman_confidence_vs_colour_error": -0.7177733778953552,
+ "spearman_confidence_vs_depth_error": -0.2863443195819855,
+ "deciles": [
+  {
+   "confidence_from": -18.830142974853516,
+   "confidence_to": -7.865700721740723,
+   "colour_error": 0.0692279040813446,
+   "depth_error_voxels": 4.193835735321045
+  },
+  {
+   "confidence_from": -7.865700721740723,
+   "confidence_to": -5.680734634399414,
+   "colour_error": 0.027413325384259224,
+   "depth_error_voxels": 1.8577880859375
+  },
+  {
+   "confidence_from": -5.680734634399414,
+   "confidence_to": -4.2217817306518555,
+   "colour_error": 0.01813388057053089,
+   "depth_error_voxels": 1.1581960916519165
+  },
+  {
+   "confidence_from": -4.2217817306518555,
+   "confidence_to": -3.0408735275268555,
+   "colour_error": 0.013558551669120789,
+   "depth_error_voxels": 0.8113698363304138
+  },
+  {
+   "confidence_from": -3.0408735275268555,
+   "confidence_to": -2.083820104598999,
+   "colour_error": 0.010518066585063934,
+   "depth_error_voxels": 0.5977201461791992
+  },
+  {
+   "confidence_from": -2.083820104598999,
+   "confidence_to": -1.3195470571517944,
+   "colour_error": 0.010006309486925602,
+   "depth_error_voxels": 0.5405639410018921
+  },
+  {
+   "confidence_from": -1.3195470571517944,
+   "confidence_to": -0.7620605230331421,
+   "colour_error": 0.009395921602845192,
+   "depth_error_voxels": 0.5534355640411377
+  },
+  {
+   "confidence_from": -0.7620605230331421,
+   "confidence_to": -0.3521748483181,
+   "colour_error": 0.0024465282913297415,
+   "depth_error_voxels": 0.16333863139152527
+  },
+  {
+   "confidence_from": -0.3521748483181,
+   "confidence_to": -0.09665077179670334,
+   "colour_error": 0.0003894451365340501,
+   "depth_error_voxels": 0.0007674684165976942
+  },
+  {
+   "confidence_from": -0.09665077179670334,
+   "confidence_to": -0.0002549839555285871,
+   "colour_error": 0.00031711591873317957,
+   "depth_error_voxels": 0.0
+  }
+ ],
+ "auroc_low_confidence_flags_worse_half_corrected": 0.8675219863653183,
+ "note": "The field auroc_low_confidence_flags_worse_half was computed with the ranks reversed (it is the probability that a worse-half position has HIGHER confidence). The corrected value is 1 minus it, exact up to ties; the code is fixed (7 Dec 2026). Spearman and deciles were not affected."
+}

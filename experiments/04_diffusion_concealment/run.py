@@ -123,7 +123,9 @@ def part_calibration(args, tok, cfg, lpips, log):
     ranks = torch.empty_like(order)
     ranks[order] = torch.arange(len(order))
     n_pos, n_neg = int(bad.sum()), int((~bad).sum())
-    auroc = float(((len(order) - 1 - ranks[bad]).float().sum() - n_pos * (n_pos - 1) / 2) / (n_pos * n_neg))
+    # ranks: 0 = most confident, so a larger rank means lower confidence; AUROC = P(a worse-half position has
+    # lower confidence than a better-half one)
+    auroc = float((ranks[bad].double().sum() - n_pos * (n_pos - 1) / 2) / (n_pos * n_neg))
 
     def spearman(x, y):
         rx, ry = x.argsort().argsort().float(), y.argsort().argsort().float()
@@ -161,8 +163,8 @@ def part_latency(args, tok, cfg, lpips, log):
     from lossysplat.data import Sequence
     from lossysplat.receiver import Receiver
     seq = Sequence(TEST[0])
-    rx = Receiver(tok, cfg, [c.cuda() for c in capture_rig(seq.center_xz(), cfg, 4)],
-                  [c.cuda() for c in eval_rig(seq.center_xz(), cfg)][:1])
+    rx = Receiver(tok, cfg, [c.to("cuda") for c in capture_rig(seq.center_xz(), cfg, 4)],
+                  [c.to("cuda") for c in eval_rig(seq.center_xz(), cfg)][:1])
     for f in range(20):
         torch.cuda.synchronize()
         t0 = time.perf_counter()
